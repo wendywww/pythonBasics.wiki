@@ -1,4 +1,7 @@
 https://visualgo.net/en/sorting?slide=1
+
+https://zhengyang2015.gitbooks.io/lintcode/backpack_ii_125.html
+
 Welcome to the pythonBasics wiki!
 1.linear search 
 def linearSearch(myitem, mylist):
