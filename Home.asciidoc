@@ -6,6 +6,9 @@ https://www.python-course.eu/python3_course.php
 https://www.tutorialspoint.com/python/python_tuples.htm
 
 interaction programming 
+http://interactivepython.org/runestone/static/pythonds/BasicDS/ImplementingaStackinPython.html
+code academic
+
 
 Welcome to the pythonBasics wiki!
 1.linear search 
@@ -35,3 +38,15 @@ found flag as false for while loop
 https://pythonschool.net/data-structures-algorithms/bubble-sort/
 
 3. Bubble -sort
+
+4.quick sort
+Quick sort
+
+def fast_sorted(L): 
+  if len(L) < 2: 
+    return L 
+pivot_element = random.choice(L) 
+    small = [i for i in L if i < pivot_element] 
+    medium = [i for i in L if i == pivot_element] 
+    large = [i for i in L if i > pivot_element] 
+        return qsort(small) + medium + qsort(large)
