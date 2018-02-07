@@ -17,3 +17,12 @@ if __name__=="__main__":
     print ("Your item is in the list!")
   else:
     print ("Your item is not in the list!")
+
+
+
+
+2.binary search by defining the root, root.left and root.right
+found flag as false for while loop
+https://pythonschool.net/data-structures-algorithms/bubble-sort/
+
+3. Bubble -sort
