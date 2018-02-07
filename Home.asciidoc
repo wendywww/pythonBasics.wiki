@@ -1,0 +1,19 @@
+Welcome to the pythonBasics wiki!
+1.linear search 
+def linearSearch(myitem, mylist):
+  found=False
+  position=0
+  while position<len(mylistand) and not found:
+    if mylist[position]==myitem:
+      found=True
+      position=position+1
+  
+  return found
+if __name__=="__main__":
+  shopping=["apples","bananas","chocolate", "pasta", "pears"]
+  #item=input("what item do you want to find?")
+  isitFound=linearSearch("bananas",shopping)
+  if isitFound:
+    print ("Your item is in the list!")
+  else:
+    print ("Your item is not in the list!")
